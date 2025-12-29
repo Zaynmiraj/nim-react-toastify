@@ -2,6 +2,10 @@
 import fs from "fs";
 import path from "path";
 import url from "url";
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 const cwd = process.cwd();
 const __filename = url.fileURLToPath(import.meta.url);
